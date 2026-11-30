@@ -85,6 +85,15 @@ a.as-stat:hover span{color:var(--ink)}
 .area-around-lead{color:var(--muted);max-width:62ch;margin:12px 0 20px}
 .area-village-chips .chip{background:var(--paper-2);border-color:var(--line);color:var(--ink);backdrop-filter:none}
 .area-village-chips .chip svg{color:var(--brand-dp)}
+.area-photo-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start}
+.area-proof{list-style:none;padding:0;margin:18px 0 6px;display:grid;gap:8px}
+.area-proof li{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;color:var(--ink)}
+.area-proof svg{width:18px;height:18px;flex:none;color:var(--brand-dp)}
+.area-figs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.area-figs figure{margin:0}
+.area-figs img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);display:block}
+.area-figs figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+@media(max-width:860px){.area-photo-grid{grid-template-columns:1fr;gap:26px}}
 .area-hub-link{margin-top:24px}
 .area-hub-link a{display:inline-flex;align-items:center;gap:7px;font-family:var(--display);font-weight:700;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:2px}
 .area-hub-link svg{width:15px;height:15px}
